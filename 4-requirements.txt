@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pytest
+httpx
+openai  # optional, only with USE_OPENAI=1
